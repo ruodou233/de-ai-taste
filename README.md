@@ -15,10 +15,10 @@ AI 写的中文一眼就能看出来：排比堆砌、过度总结、假大空�
 
 ## 它检测什么
 
-信号库（[references/ai-taste-signals.md](references/ai-taste-signals.md)）来自跨中英文社区的持续调研，51 条信号分六类：
+信号库（[references/ai-taste-signals.md](references/ai-taste-signals.md)）来自跨中英文社区的持续调研，49 条信号分六类：
 
-- **句式与词汇**：「不是A而是B」对照句、三项排比、公文连接词、伪口语风格宣誓、开场寒暄、收尾套话、企业黑话与技术玄学词
-- **结构与节奏**：总分总八股、显式顺序串联、段落均匀配重、小标题清单化、强行升华式收束
+- **句式与词汇**：「不是A而是B」对照句、三项排比、连接词与顺序词串联、伪口语风格宣誓、开场寒暄、收尾套话、企业黑话与技术玄学词
+- **结构与节奏**：总分总八股、小标题清单化、强行升华式收束
 - **标点与排版**：破折号密度、双引号强调过密、顿号堆砌、Markdown 装饰、全半角漂移、不合理的精确数字
 - **修辞与描写**：比喻空转、左分支修饰语堆叠、感官套模板、对话伴随动作、人物标签工具化
 - **内容与姿态**：正确的废话、经验缺席与假具体、安全中立抹平立场、案例完美选择零成本、谄媚式肯定
@@ -53,7 +53,7 @@ git clone https://github.com/ruodou233/de-ai-taste.git ~/.claude/skills/de-ai-ta
 
 ## 更新
 
-AI 的写作癖好随模型迭代变化（破折号是 ChatGPT 系的癖好，「量子纠缠」式玄学词是 DeepSeek 系的），信号库会随之定期更新。Watch/Star 本仓库获取更新。
+AI 的写作癖好随模型迭代变化（破折号早年是 ChatGPT 系的癖好，现在用得最多的是 Claude 和 DeepSeek，GPT 反倒比人用得少，见 [lieflat 的实测](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)；「量子纠缠」式玄学词是 DeepSeek 系的），信号库会随之定期更新。Watch/Star 本仓库获取更新。
 
 ## 反馈与作者
 
@@ -66,7 +66,6 @@ AI 的写作癖好随模型迭代变化（破折号是 ChatGPT 系的癖好，�
 
 ## 相关 Skill 推荐
 
-<!-- 本表由维护脚本生成，勿手工编辑 -->
 - [domain-explorer](https://github.com/ruodou233/domain-explorer)：速通新领域：入门、转行、选课题，先把来龙去脉和各路说法弄明白<br>Get up to speed on a new topic through its history, competing approaches, expert debates, and practical experience.
 - [improve-product-plan](https://github.com/ruodou233/improve-product-plan)：想做成一个作品？把应用、工具、自动化和游戏想法打磨成能开工的方案<br>Plan product requirements and MVP scope, then produce a development spec with milestones and acceptance criteria.
 

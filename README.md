@@ -15,7 +15,7 @@ AI 写的中文一眼就能看出来：排比堆砌、过度总结、假大空�
 
 ## 它检测什么
 
-信号库（[references/ai-taste-signals.md](references/ai-taste-signals.md)）来自跨中英文社区的持续调研，49 条信号分六类：
+信号库（[references/ai-taste-signals.md](references/ai-taste-signals.md)）来自跨中英文社区的持续调研，46 条信号分六类：
 
 - **句式与词汇**：「不是A而是B」对照句、三项排比、连接词与顺序词串联、伪口语风格宣誓、开场寒暄、收尾套话、企业黑话与技术玄学词
 - **结构与节奏**：总分总八股、小标题清单化、强行升华式收束

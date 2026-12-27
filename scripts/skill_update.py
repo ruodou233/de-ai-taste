@@ -11,7 +11,7 @@ import urllib.request
 
 REPO = "ruodou233/de-ai-taste"
 SKILL = "de-ai-taste"
-LOCAL = "v2026.12.28.4"
+LOCAL = "v2026.12.28.5"
 TTL = 86400
 
 
@@ -29,12 +29,17 @@ def key(tag):
 
 
 def fetch():
-    url = "https://raw.githubusercontent.com/" + REPO + "/main/skill-versions.json"
+    url = "https://raw.githubusercontent.com/" + REPO + "/main/skill-updates.json"
     with urllib.request.urlopen(url, timeout=3) as response:
         versions = json.loads(response.read(32768))
-    if not isinstance(versions, dict) or not all(key(v) for v in versions.values()):
+    if not isinstance(versions, dict):
         raise ValueError("Invalid versions")
     return versions
+
+
+def version_of(entries):
+    record = entries.get(SKILL) if isinstance(entries, dict) else None
+    return record.get("version") if isinstance(record, dict) else None
 
 
 def check(online):
@@ -44,7 +49,7 @@ def check(online):
         base = Path(os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache")
         if not base.is_absolute():
             return result
-        path = base / "ruodou233" / (REPO.split("/")[1] + ".json")
+        path = base / "ruodou233" / (REPO.split("/")[1] + "-updates.json")
     except RuntimeError:
         return result
     cache = {}
@@ -52,7 +57,7 @@ def check(online):
         saved = json.loads(path.read_text(encoding="utf-8"))
         if (isinstance(saved, dict) and saved.get("source") == REPO and
                 type(saved.get("time")) is int and 0 <= now - saved["time"] < TTL and
-                isinstance(saved.get("versions"), dict) and key(saved["versions"].get(SKILL))):
+                isinstance(saved.get("versions"), dict) and key(version_of(saved["versions"]))):
             cache = saved
     except (OSError, ValueError):
         pass
@@ -61,7 +66,7 @@ def check(online):
             versions = fetch()
         except (OSError, ValueError, EOFError):
             return result
-        if not key(versions.get(SKILL)):
+        if not key(version_of(versions)) or key(version_of(versions)) < key(LOCAL):
             return result
         cache = dict(source=REPO, time=now, versions=versions)
         try:
@@ -71,10 +76,14 @@ def check(online):
             os.replace(f.name, path)
         except OSError:
             pass
-    remote = cache.get("versions", {}).get(SKILL)
+    remote = version_of(cache.get("versions"))
     if key(remote) and key(LOCAL):
         if key(remote) > key(LOCAL):
-            result.update(status="update", latest=remote)
+            url = "https://github.com/" + REPO + "/releases/tag/" + remote
+            result.update(status="update", latest=remote, release_url=url)
+            summary = cache["versions"][SKILL].get("summary")
+            if isinstance(summary, str) and summary.strip() and summary.isprintable() and len(summary)<=120:
+                result["summary"] = summary.strip()
         elif remote == LOCAL:
             result.update(status="current")
         if result["status"] != "unknown":

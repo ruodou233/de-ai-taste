@@ -11,7 +11,7 @@ import urllib.request
 
 REPO = "ruodou233/de-ai-taste"
 SKILL = "de-ai-taste"
-LOCAL = "v2026.12.28.2"
+LOCAL = "v2026.12.28.3"
 TTL = 86400
 
 

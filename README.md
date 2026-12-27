@@ -91,17 +91,18 @@ git clone https://github.com/ruodou233/de-ai-taste.git ~/.claude/skills/de-ai-ta
 <!-- skill-support -->
 <a id="skill-help"></a>
 
-## 需要帮忙，或想给我提个建议？
+## 联系与反馈
 
-我是错误乱码。这个技能免费分享给你。
+我是错误乱码，这个技能免费分享给你。需要帮忙就[来找我](https://github.com/ruodou233#找到我)，有建议可以让 AI 帮你[反馈](https://github.com/ruodou233/de-ai-taste/issues/new)或提 PR。
 
-它有没有把一句特别像你的话，也当成套话挑了出来？我很想看看这种误判。举一句不涉及隐私的例子就行。
+<details>
+<summary>联系方式和更新设置</summary>
 
-遇到困难或想提建议，可以[在 GitHub 公开留言](https://github.com/ruodou233/de-ai-taste/issues/new)，也欢迎直接提 PR。哪怕只留一句话也行。不用 GitHub 的话，在小红书找「错误乱码」、微信公众号找「能工智人错误乱码」，或在 B 站找「若逗道人」。
+小红书「错误乱码」 · 微信公众号「能工智人错误乱码」 · B 站「若逗道人」
 
-不知道怎么写，就跟助手说“帮我把刚才的问题整理成给作者的留言”。先看草稿，删掉隐私再发送。只在聊天里说，我还收不到。
+[版本](https://github.com/ruodou233/de-ai-taste/tags) · [更新说明](https://github.com/ruodou233/de-ai-taste/releases)　想自动检查，可以告诉助手“以后用时帮我查新版”。说“不再提示和检查”即可关闭。支持 Python 3.9+ 的助手可在技能目录运行 `python3 -I scripts/skill_update.py --online`，读取 GitHub 公开版本清单，缓存 24 小时。GitHub 能看到请求来源。脚本不上传对话或本地文件，也不自动安装。
 
-**[查看版本](https://github.com/ruodou233/de-ai-taste/tags)** · [更新说明](https://github.com/ruodou233/de-ai-taste/releases)　想让助手用时自动检查，可以说“以后用这个技能时，允许检查 GitHub 上的新版”。支持运行 Python 3.9+ 的助手可用技能目录里的 `python3 -I scripts/skill_update.py --online` 读取本仓库的公开版本清单，结果按仓库在本机缓存 24 小时。GitHub 能看到请求来源，脚本不上传对话或本地文件，也不会安装更新。可以说“以后不用提示，也不要检查更新”。
+</details>
 <!-- /skill-support -->
 
 ## 相关 Skill 推荐

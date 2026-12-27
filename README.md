@@ -1,4 +1,4 @@
-# 中文去 AI 味｜Chinese Writing Humanizer
+# 去 AI 味｜Writing Humanizer
 
 为了弄明白文章里的 AI 味到底是怎么来的，我从 B 站、V2EX、少数派等社区收集了几百条真实材料，研究大家在吐槽什么，做了这个去 AI 味的 skill。
 
@@ -8,7 +8,7 @@
 
 用它改文章，**先批注，改哪句你说了算。** 那些有点怪、但一看就知道是你写的句子，尽管留着。
 
-Review Chinese writing for formulaic phrasing. Choose which edits to apply.
+It flags formulaic phrasing and suggests edits in the original language. You choose which changes to apply.
 
 ## 用两句话试试
 
@@ -21,6 +21,14 @@ Review Chinese writing for formulaic phrasing. Choose which edits to apply.
 **预期批注（虚构示例）**　“好的，我来为您总结。”像助手在回复提问，邻居只需要知道停水安排。建议删掉这句。
 
 这一步原稿不动。你确认只删第一句后，剩下的应当一字不变：“周三下午三点停水两小时，请提前储水。”
+
+也可以用一种语言提问，审另一种语言的稿子。比如：
+
+> 用中文批注这条英文通知，保留英文原稿。
+>
+> Sure, here’s the announcement you requested. The library closes at 5 p.m. on Friday.
+
+第一句是助手在回话，建议整句删掉。你同意后，通知就只剩 “The library closes at 5 p.m. on Friday.”
 
 ## 哪些文字可以拿来过一遍
 
